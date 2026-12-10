@@ -1,0 +1,3 @@
+CROSS_COMPILE=aarch64-linux-
+build.sh: line 8: aarch64-linux-gcc: command not found
+Build exit status: 127
